@@ -1,0 +1,32 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# ── Jupyter ────────────────────────────────────────────
+.ipynb_checkpoints
+*-checkpoint.ipynb
+
+# ── Data & artefacts (NEVER commit) ────────────────────
+*.npy
+*.npz
+*.csv
+*.h5
+*.hdf5
+*.parquet
+*.pt
+*.pth
+*.ckpt
+model_input_w4/
+results/
+checkpoints/
+runs/
+
+# ── OS / IDE ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

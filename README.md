@@ -158,7 +158,6 @@ default; flip to `False` to use CUDA.
 
 ## ✍️ Author
 
-**Ibón García Gómez** — Research Project, 2026.
-Paper in preparation.
+**Ibón García Gómez** 
 
 Released under the MIT License — see [`LICENSE`](LICENSE).

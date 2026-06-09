@@ -11,8 +11,6 @@ and exploits the full **D₆ₕ point-group symmetry** of the hex unit cell to
 collapse the prediction space to one **fundamental sextant** (60°), which is
 then folded back to the physical (x, y) by the inverse symmetry transform.
 
-> 📝 **Status:** A scientific paper presenting this pipeline and results is
-> currently in preparation for publication.
 
 ---
 
